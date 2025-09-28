@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/static/css/main.dcd5e97e.css",
+    "main.js": "/static/js/main.0659c397.js",
+    "static/js/453.7373d53b.chunk.js": "/static/js/453.7373d53b.chunk.js",
+    "static/media/bg2.jpg": "/static/media/bg2.56e54f77ee4a8798ced9.jpg",
+    "static/media/image1.png": "/static/media/image1.3169e3443ea5bfdeaef1.png",
+    "static/media/bg3.png": "/static/media/bg3.623df91f8aae79b018f8.png",
+    "static/media/bg5.jpg": "/static/media/bg5.38b0cd3377bee127e3aa.jpg",
+    "static/media/who-gmp.png": "/static/media/who-gmp.7ac0596d2a6faca54331.png",
+    "static/media/GMP.png": "/static/media/GMP.1626dc77d6cb5bb901ad.png",
+    "static/media/bg1.jpg": "/static/media/bg1.7341d07cac7da8adf4b3.jpg",
+    "static/media/bg.jpg": "/static/media/bg.759ca1f134e6f880f3c7.jpg",
+    "static/media/iso-9001.png": "/static/media/iso-9001.a2d5960cba4b68a78d13.png",
+    "static/media/koshir.png": "/static/media/koshir.f5230c8d1f8bc6231711.png",
+    "static/media/logo.jpg": "/static/media/logo.e450486ec5b41b2ff057.jpg",
+    "static/media/innovation-diagram.jpg": "/static/media/innovation-diagram.b1b900382180489afc5b.jpg",
+    "static/media/iso-25001.png": "/static/media/iso-25001.0c2c238c9a86599c93ea.png",
+    "static/media/eu-gmp.jpeg": "/static/media/eu-gmp.b202e6c60887e6900222.jpeg",
+    "static/media/iso-14001.jpg": "/static/media/iso-14001.ffc394cb448896b8b1c0.jpg",
+    "static/media/halal.jpg": "/static/media/halal.5c5d34994cb1d08589cf.jpg",
+    "index.html": "/index.html",
+    "main.dcd5e97e.css.map": "/static/css/main.dcd5e97e.css.map",
+    "main.0659c397.js.map": "/static/js/main.0659c397.js.map",
+    "453.7373d53b.chunk.js.map": "/static/js/453.7373d53b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dcd5e97e.css",
+    "static/js/main.0659c397.js"
+  ]
+}
